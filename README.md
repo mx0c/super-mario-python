@@ -4,8 +4,12 @@ This is inspired by Meth-Meth-Method's [super mario game](https://github.com/met
 
 ## Running
 
-* $ pip install -r requirements.txt
+* $ python -m pip install -r requirements.txt
 * $ python main.py
+
+Use Python 3.11 or newer. The dependencies support Python 3.14.
+Pygame Community Edition (`pygame-ce`) provides the `pygame` module used by the game.
+In PyCharm, select the project's `.venv` interpreter for both installation and running.
 
 ## Standalone windows build
 
@@ -24,7 +28,7 @@ This is inspired by Meth-Meth-Method's [super mario game](https://github.com/met
 ![Alt text](img/pics.png "current state")
 
 ## Dependencies	
-* pygame	
+* pygame-ce
 * scipy	
 
 ## Contribution
